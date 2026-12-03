@@ -33,6 +33,28 @@
     text-align: left;
 }
 
+.buttons-container {
+  margin: 20px 0;
+}
+
+.nav-btn {
+  display: inline-block;
+  padding: 12px 24px;
+  margin-right: 10px;
+  background-color: #24292f;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.nav-btn:hover {
+  background-color: #57606a; /* Цвет кнопки при наведении */
+}
+
+
 .image-link {
     display: inline-block;
     transition: transform 0.3s ease;
