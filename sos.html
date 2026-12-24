@@ -5,13 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>this is what you’re looking for</title>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300&display=swap" rel="stylesheet">
+
 
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
 
+ @font-face {
+  font-family: '8bitoperator JVE';
+  src: url('8bitoperator_jve.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+
+/* на маленьких экранах — 16px, тоже кратно пиксельной сетке */
+@media (max-width: 600px) {
+  h1 { font-size: 16px; }
+}
+ 
   body {
     min-height: 100vh;
     background: #000;
@@ -24,16 +36,15 @@
   }
 
   h1 {
-    font-family: 'Cormorant Garamond', serif;
-    font-style: italic;
-    font-weight: 300;
-    font-size: clamp(30px, 5vw, 64px);
-    letter-spacing: .06em;
-    color: #f2ede4;
-    text-align: center;
-    text-shadow: 0 0 35px rgba(242, 237, 228, .3);
-    animation: appear 1.6s ease both;
-  }
+  font-family: '8bitoperator JVE', monospace;
+  font-style: normal;
+  font-weight: normal;
+  font-size: 32px;
+  letter-spacing: 0;
+  color: #fff;
+  text-align: center;
+  animation: appear 1.6s ease both;
+}
 
   .gif-wrap { animation: appear 1.6s ease .5s both; }
 
