@@ -8,6 +8,28 @@
     color: #ff0000;
 }
 
+.emo-btn {
+  display: inline-flex;
+  flex: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #17181d;
+  border: 1px solid rgba(255,255,255,.18);
+  vertical-align: middle;
+  transition: transform .18s, box-shadow .18s;
+}
+.emo-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.emo-btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 0 18px rgba(255,255,255,.35);
+}
 
 }
 
